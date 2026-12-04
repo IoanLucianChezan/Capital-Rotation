@@ -1,19 +1,7 @@
 name: Actualizează datele pieței
 
 on:
-  schedule:
-    - cron: "0 22 * * 1-5"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/refresh-market-data.yml"
-      - "scripts/refresh-market-data.mjs"
-      - "scripts/refresh-macro-data.mjs"
-      - "scripts/refresh-sector-rotation-history.mjs"
-      - "scripts/refresh-vix-data.mjs"
-      - "scripts/generate-ai-report.mjs"
-      - "config/etfs.mjs"
 
 permissions:
   contents: write

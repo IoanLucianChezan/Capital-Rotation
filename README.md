@@ -10,6 +10,6 @@ Aplicație statică pentru GitHub Pages, concentrată pe rotația celor 11 secto
 
 ## Actualizare
 
-GitHub Actions rulează în zilele lucrătoare la 22:00 UTC și actualizează prețurile EOD, indicatorii FRED, istoricul scorului sectorial și raportul AI. Site-ul se deschide direct în **Sector Rotation Weekly**.
+Actualizările automate sunt oprite. Site-ul afișează ultimele date salvate; actualizarea poate fi pornită manual din GitHub Actions, dacă va fi necesar. Site-ul se deschide direct în **Sector Rotation Weekly**.
 
 Cheile `FINNHUB_API_KEY`, `TWELVE_DATA_API_KEY` și `GROQ_API_KEY` rămân exclusiv în GitHub Secrets. Sursa principală pentru prețurile zilnice este Nasdaq EOD, iar celelalte surse sunt rezerve.
